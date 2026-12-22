@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/aliyun/alibaba-cloud-sdk-go v1.63.107
 	github.com/allegro/bigcache/v3 v3.2.0
-	github.com/coocood/freecache v1.2.7
+	github.com/coocood/freecache v1.2.8
 	github.com/gin-gonic/gin v1.12.0
 	github.com/go-resty/resty/v2 v2.17.2
 	github.com/gofrs/uuid/v5 v5.5.1
